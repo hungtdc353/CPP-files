@@ -1,15 +1,18 @@
 #include<iostream>
+#include<iomanip>
 using namespace std;
-int main(){ double P, S, VAT, T;
-     int Q;
-    cout<<"Nhap P: ";
-    cin>>P;cout<<"Nhap Q (1-100): ";
-    cin>>Q;
-     S = P * Q;
-    VAT = S * 8 / 100;
-    T = S + VAT;
-    cout<<"S = "<<S<<endl;
-    cout<<"VAT = "<<VAT<<endl;
-    cout<<"T = "<<T<<endl;
-    return 0;
+int mmain(){
+    string msv, hoten;
+    float diem;
+    cout<<"Nhap ma sinh vien:";
+    getline(cin, msv);
+    cout<<"Nhap ho ten:";
+    getline(cin, hoten);
+    cout<<"Nhap diem:";
+    cin>>diem;
+    cin.ignore();
+    cout<<"|Ma sinh vien     |Ho ten          |Diem     |"<<endl;
+    cout<<"|"<<left<<setw(17)<<msv<<"|"<<left<<setw(16)<<hoten<<"|"<<left<<setw(9)<<diem<<"|"<<endl;
+
+
 }
